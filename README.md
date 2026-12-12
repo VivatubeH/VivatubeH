@@ -4,3 +4,22 @@
 
 > **The best way to learn is just to do it.** 무언가를 배우는 가장 좋은 방법은 그냥 해보는 것
 
+### 🚀 Featured Repositories & Labs
+
+### 📅 Growth Log
+| Month | Focus Area | What I did & Learned |
+| :--- | :--- | :--- |
+| **2026.12** | **Linux** | | 
+
+### 🎓 Education & Training
+| Period | Course / Program | Organization |
+| :--- | :--- | :--- |
+| **2026.12.07 ~ 2027.06.07** *(진행 중)* | [영등포 8기] Enterprise AI Cloud MSP 엔지니어 양성 | 청년취업사관학교 새싹 (SeSAC) |
+
+### 📜 Certifications
+| Certification | Status | Date |
+| :--- | :--- | :--- |
+| **정보처리기사** | ✅ Passed | 2024.06.18 |
+| ** ** | 🎯 Preparing | 2027 *(Target)* |
+
+### 🛠️ Tech Stack & Tools
