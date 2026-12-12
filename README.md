@@ -20,6 +20,5 @@
 | Certification | Status | Date |
 | :--- | :--- | :--- |
 | **정보처리기사** | ✅ Passed | 2024.06.18 |
-| ** ** | 🎯 Preparing | 2027 *(Target)* |
 
 ### 🛠️ Tech Stack & Tools
