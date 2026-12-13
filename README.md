@@ -22,3 +22,18 @@
 | **정보처리기사** | ✅ Passed | 2024.06.18 |
 
 ### 🛠️ Tech Stack & Tools
+
+### 🤝 Team Projects
+| Period | Project | Role & Key Contributions | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **(예정)** | *SeSAC Final Project* | | |
+
+### 💻 Personal Projects
+| Period | Project | Description & Architecture | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **(예정)**  | *Coming Soon* | | |
+
+### 🧪 Toy Projects & Scripts
+| Date | Project / Script | What It Does | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **(예정)** | *Coming Soon* | | |
